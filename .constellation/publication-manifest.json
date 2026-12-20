@@ -6,17 +6,17 @@
     "configurationDigest": null,
     "evidenceDigest": null
   },
-  "referenceDate": "2026-12-19",
+  "referenceDate": "2026-12-20",
   "artifact": {
     "format": "svg",
     "filename": "tech-stack.svg",
-    "digest": "sha256:2e17735c6e8ea8426cd9a677fd8931dbfa01b63165032973a56e9b6c8b022bc2",
-    "bytes": 389414
+    "digest": "sha256:8c5ec907dee7d6ff8ec6028d21062c5d43d332a47f69b0689e6b60e61b38d7ed",
+    "bytes": 128261
   },
   "destination": {
     "identity": "journey-to-code-org/.github@output"
   },
-  "revision": 8,
+  "revision": 9,
   "generation": "success",
   "diagnostics": []
 }
