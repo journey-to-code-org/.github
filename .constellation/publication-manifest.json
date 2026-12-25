@@ -1,22 +1,22 @@
 {
   "version": 1,
   "source": {
-    "identity": "journey-to-code-org/.github@ccf5b5d87d7661743e9c14329f1b26043a2da0b6",
+    "identity": "journey-to-code-org/.github@8d241c5dc23c22c55cd5473e679a9f6649a1912d",
     "account": "journey-to-code-org",
     "configurationDigest": null,
     "evidenceDigest": null
   },
-  "referenceDate": "2026-12-24",
+  "referenceDate": "2026-12-25",
   "artifact": {
     "format": "svg",
     "filename": "tech-stack.svg",
-    "digest": "sha256:64d859d26bfb9726926e7e8f85ca8140135166632b3c1ab200987719163a5d2c",
-    "bytes": 376449
+    "digest": "sha256:403b0e5015519f648101e694303339e2e1a639548581993e6dcce17bcb67dae4",
+    "bytes": 367664
   },
   "destination": {
     "identity": "journey-to-code-org/.github@output"
   },
-  "revision": 13,
+  "revision": 14,
   "generation": "success",
   "diagnostics": []
 }
